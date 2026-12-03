@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node.js y React
+node_modules/
+npm-debug.log*
+*.local
+
+# Variables de entorno
+.env.*
+!.env.example
+
+# Visual Studio Code
+.vscode/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
