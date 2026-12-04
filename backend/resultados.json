@@ -1,0 +1,104 @@
+{
+  "superficie_ha": 13.6,
+  "parcelas": [
+    {
+      "refcat": "16255A50900025",
+      "ha_dentro": 0.36705118316792434,
+      "pct_finca": 2.6989154822817985,
+      "pct_parcela": 13.513784896282171
+    },
+    {
+      "refcat": "16255A50900026",
+      "ha_dentro": 1.0908162987620227,
+      "pct_finca": 8.020736976366791,
+      "pct_parcela": 52.061254564238354
+    },
+    {
+      "refcat": "16255A50900027",
+      "ha_dentro": 1.9429749460936805,
+      "pct_finca": 14.286631958079818,
+      "pct_parcela": 39.65860861744066
+    },
+    {
+      "refcat": "16255A50900041",
+      "ha_dentro": 2.7673880641184727,
+      "pct_finca": 20.34851495987193,
+      "pct_parcela": 56.307542359622346
+    },
+    {
+      "refcat": "16255A50900042",
+      "ha_dentro": 0.6885400105559516,
+      "pct_finca": 5.062812435642691,
+      "pct_parcela": 100.0
+    },
+    {
+      "refcat": "16255A50900043",
+      "ha_dentro": 1.3144485261571723,
+      "pct_finca": 9.665097513893802,
+      "pct_parcela": 100.00000000000003
+    },
+    {
+      "refcat": "16255A50900048",
+      "ha_dentro": 1.459432783892393,
+      "pct_finca": 10.731162073368887,
+      "pct_parcela": 99.66795296500504
+    },
+    {
+      "refcat": "16255A50900049",
+      "ha_dentro": 1.325648593414162,
+      "pct_finca": 9.74745124631225,
+      "pct_parcela": 92.10365594823998
+    },
+    {
+      "refcat": "16255A50900050",
+      "ha_dentro": 0.5917506630016632,
+      "pct_finca": 4.351123492483195,
+      "pct_parcela": 36.170670959308275
+    },
+    {
+      "refcat": "16255A50900051",
+      "ha_dentro": 0.02083539510525885,
+      "pct_finca": 0.1532019865559599,
+      "pct_parcela": 1.0223342921072978
+    },
+    {
+      "refcat": "16255A50909011",
+      "ha_dentro": 1.6939055081417715,
+      "pct_finca": 12.455232433768527,
+      "pct_parcela": 17.357366946424417
+    },
+    {
+      "refcat": "16255A50909015",
+      "ha_dentro": 0.3020868341590054,
+      "pct_finca": 2.2212347244559467,
+      "pct_parcela": 11.326589436301918
+    },
+    {
+      "refcat": "16255A51000079",
+      "ha_dentro": 0.018716854007782478,
+      "pct_finca": 0.13762442236319333,
+      "pct_parcela": 1.8081078980898682
+    },
+    {
+      "refcat": "16255A51000080",
+      "ha_dentro": 0.016355341133271667,
+      "pct_finca": 0.1202602945496912,
+      "pct_parcela": 0.7907940444585827
+    }
+  ],
+  "otras_parcelas": {
+    "27023A14100219": {
+      "superficie_calculada_m2": 18412.716965789285,
+      "superficie_catastro_m2": 18409.0
+    },
+    "38043A01700438": {
+      "superficie_calculada_m2": 1944105.3106171286,
+      "superficie_catastro_m2": 1944084.0
+    }
+  },
+  "finca_dudosa": {
+    "aceptada": false,
+    "superficie_ha": null,
+    "motivo": "No se ha indicado el CRS. Geometría no válida: Self-intersection[578150 4456150]."
+  }
+}
