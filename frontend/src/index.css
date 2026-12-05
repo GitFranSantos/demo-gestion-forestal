@@ -1,0 +1,18 @@
+/* Estilos generales de la aplicación. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f4;
+  color: #26332b;
+}
+
+input,
+textarea,
+button,
+select {
+  font: inherit;
+}

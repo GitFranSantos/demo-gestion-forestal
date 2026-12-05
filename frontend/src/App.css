@@ -1,0 +1,211 @@
+/* Cabecera de la aplicación. */
+.cabecera {
+  background-color: #244b35;
+  color: white;
+  padding: 20px 30px;
+}
+
+.cabecera h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.cabecera p {
+  margin: 8px 0 0;
+}
+
+
+/* Contenedor principal. */
+.contenedor {
+  display: grid;
+  grid-template-columns: 380px minmax(0, 1fr);
+  gap: 20px;
+  padding: 24px;
+  align-items: start;
+}
+
+
+/* Paneles de contenido. */
+.panel {
+  background-color: white;
+  border: 1px solid #dce3dd;
+  border-radius: 8px;
+  padding: 24px;
+  min-width: 0;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+
+/* Formulario de alta de fincas. */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+textarea,
+select {
+  padding: 10px;
+  border: 1px solid #cbd5ce;
+  border-radius: 5px;
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+}
+
+
+/* Botones de la aplicación. */
+button {
+  background-color: #244b35;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #356849;
+}
+
+
+/* Mensajes de error. */
+.error {
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+
+/* Elementos del listado de fincas. */
+.finca-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 10px;
+  text-align: left;
+  background-color: #e8eee8;
+  color: #244b35;
+  border: 1px solid #cbd5ce;
+}
+
+.finca-item:hover {
+  background-color: #d5e4d8;
+}
+
+
+/* Ventana modal del listado de fincas. */
+.modal-fondo {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 20px;
+}
+
+.modal-contenido {
+  background-color: white;
+  padding: 24px;
+  border-radius: 8px;
+  width: 500px;
+  max-width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal-contenido h2 {
+  margin-top: 0;
+}
+
+
+/* Panel de visualización cartográfica. */
+.panel-mapa {
+  grid-column: 2;
+  grid-row: 1 / 3;
+}
+
+.mapa {
+  width: 100%;
+  height: 450px;
+  background-color: #e8eee8;
+  border: 1px solid #dce3dd;
+  border-radius: 5px;
+  margin-bottom: 24px;
+}
+
+
+/* Estados de las capas de información. */
+.estado-capa {
+  padding: 10px 15px;
+  margin: 15px 0;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.estado-capa.ok {
+  background-color: #e8f5e9;
+  color: #256029;
+}
+
+.estado-capa.vacio {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.estado-capa.fallida {
+  background-color: #fce8e8;
+  color: #b91c1c;
+}
+
+
+/* Tabla de resultados catastrales. */
+.tabla-parcelas {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.tabla-parcelas th,
+.tabla-parcelas td {
+  padding: 10px;
+  border: 1px solid #dce3dd;
+  text-align: left;
+}
+
+.tabla-parcelas th {
+  background-color: #244b35;
+  color: white;
+}
+
+.tabla-parcelas tbody tr:nth-child(even) {
+  background-color: #f4f6f4;
+}
+
+
+/* Adaptación a pantallas pequeñas. */
+@media (max-width: 900px) {
+  .contenedor {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panel-mapa {
+    grid-column: auto;
+    grid-row: auto;
+    overflow-x: auto;
+  }
+}

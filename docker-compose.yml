@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: forestal_db
+    environment:
+      POSTGRES_DB: forestal
+      POSTGRES_USER: forestal
+      POSTGRES_PASSWORD: forestal
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./bbdd/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  postgres_data:
