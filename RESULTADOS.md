@@ -1,4 +1,4 @@
-Resultados — Parte A
+# Resultados — Parte A
 
 ## 1. Superficie de Los Pinarejos
 
@@ -19,7 +19,7 @@ Se ha transformado la finca de EPSG:23030 a EPSG:4258 mediante PyProj para consu
 
 Se ha procesado la respuesta XML, invirtiendo el orden de las coordenadas recibidas (latitud, longitud) para adaptarlas al formato utilizado por Shapely.
 
-Posteriormente, se han transformado la finca y las parcelas a EPSG:25830 para calcular sus intersecciones exactas y superficies en metros.
+Posteriormente, se han transformado la finca y las parcelas a EPSG:25830 para calcular sus intersecciones exactas y superficies en metros cuadrados.
 
 | Referencia catastral | Ha dentro | % Finca | % Parcela |
 |---|---:|---:|---:|
@@ -43,7 +43,7 @@ De las 19 parcelas devueltas por el Catastro, 14 presentan una intersección con
 
 La suma de las intersecciones coincide con la superficie del ejercicio 1 dentro de la tolerancia establecida de 1 m². La pequeña diferencia es coherente con la transformación entre sistemas de coordenadas.
 
-La suma de los porcentajes de la finca es prácticamente del 100 %. Las desviaciones mínimas respecto al 100 % se deben a la precisión de las operaciones en coma flotante.
+La suma de los porcentajes de la finca es prácticamente del 100 %. Las pequeñas desviaciones pueden deberse a la precisión de las geometrías, las operaciones en coma flotante y el redondeo de los resultados.
 
 ## 3. Comparación de superficies catastrales
 
@@ -79,11 +79,9 @@ No se ha supuesto ningún CRS, calculado la superficie ni reparado automáticame
 
 ## 5. Generación de resultados.json
 
-Los cuatro ejercicios se ejecutan mediante el comando:
+Los cuatro ejercicios se ejecutan desde el directorio `backend`, con el entorno virtual activado, mediante el comando:
 
-```bash
 python resultados.py
-```
 
 El programa genera automáticamente `resultados.json` con la estructura solicitada en el enunciado, conservando la precisión original de los cálculos.
 
